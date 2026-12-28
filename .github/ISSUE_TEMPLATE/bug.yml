@@ -1,0 +1,131 @@
+name: Laporan Bug
+description: Laporkan masalah di Rhythm48 (rhythm48.web.id)
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: "Issue ini bisa dibaca siapa saja. Jangan cantumkan password, nomor telepon, atau data pribadi."
+  - type: dropdown
+    id: bagian
+    attributes:
+      label: Bagian yang bermasalah
+      options:
+        - Layar utama
+        - Pilih lagu
+        - Gameplay (note, timing, skor)
+        - Audio atau musik
+        - 2 Player Versus
+        - My Cards dan combine
+        - Card Shop dan pack
+        - Daily dan misi
+        - Oshi dan lineup
+        - Leaderboard
+        - Mods
+        - Settings atau data simpanan
+        - Controller
+        - Halaman About
+        - Lainnya
+    validations:
+      required: true
+  - type: textarea
+    id: deskripsi
+    attributes:
+      label: Deskripsi masalah
+    validations:
+      required: true
+  - type: textarea
+    id: langkah
+    attributes:
+      label: Langkah memunculkan masalah
+      placeholder: "1. Buka ...\n2. Klik ..."
+    validations:
+      required: true
+  - type: textarea
+    id: harapan
+    attributes:
+      label: Yang seharusnya terjadi
+    validations:
+      required: true
+  - type: textarea
+    id: kenyataan
+    attributes:
+      label: Yang terjadi
+    validations:
+      required: true
+  - type: dropdown
+    id: frekuensi
+    attributes:
+      label: Seberapa sering terjadi
+      options:
+        - Selalu
+        - Sering
+        - Kadang-kadang
+        - Baru sekali
+    validations:
+      required: true
+  - type: input
+    id: lagu
+    attributes:
+      label: Lagu, tingkat kesulitan, dan mods
+      description: Isi jika masalah terjadi saat bermain.
+      placeholder: "Contoh: 12 Seconds, hard, Hidden"
+  - type: dropdown
+    id: kontrol
+    attributes:
+      label: Cara bermain
+      options:
+        - Layar sentuh
+        - Keyboard
+        - Mouse
+        - Controller Xbox
+        - Controller PlayStation
+        - Controller lain
+    validations:
+      required: true
+  - type: input
+    id: perangkat
+    attributes:
+      label: Perangkat (merek/tipe)
+      placeholder: "Contoh: Samsung A54, laptop Asus"
+    validations:
+      required: true
+  - type: input
+    id: os
+    attributes:
+      label: Sistem operasi dan versi
+      placeholder: "Contoh: Android 15, iOS 18, Windows 11"
+    validations:
+      required: true
+  - type: input
+    id: browser
+    attributes:
+      label: Browser dan versi
+      placeholder: "Contoh: Chrome 131"
+    validations:
+      required: true
+  - type: input
+    id: layar
+    attributes:
+      label: Posisi layar / fullscreen
+      placeholder: "Contoh: landscape, fullscreen"
+    validations:
+      required: true
+  - type: input
+    id: waktu
+    attributes:
+      label: Tanggal dan jam kejadian (WIB)
+      placeholder: "Contoh: 28 Desember 2026, 20.15"
+  - type: textarea
+    id: lampiran
+    attributes:
+      label: Screenshot atau rekaman layar
+  - type: checkboxes
+    id: cek
+    attributes:
+      label: Sebelum mengirim
+      options:
+        - label: Saya sudah mencari di Issues dan belum menemukan laporan yang sama.
+          required: true
+        - label: Saya sudah memuat ulang halaman dan masalahnya masih ada.
+          required: true
